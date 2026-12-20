@@ -31,9 +31,9 @@ Publish the website in Localhost.
 
 PROGRAM:
 
-administration.html
+```administration.html
 
-'''
+
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Administration</title><link rel="stylesheet" href="style.css"></head><body>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
@@ -47,10 +47,10 @@ administration.html
 <article class="team-card"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Finance manager"><h3>Vikram Singh</h3><p>Finance Manager</p></article>
 <article class="team-card"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Customer relations manager"><h3>Meera Nair</h3><p>Customer Relations Manager</p></article>
 </div></main><footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kishore Kumar P</strong></p></footer></body></html>
-'''
+
 contact.html  
 
-'''
+
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Contact Us</title><link rel="stylesheet" href="style.css"></head><body>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
@@ -58,11 +58,11 @@ contact.html
 <main class="container"><section class="page-heading"><p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p><h1>Contact Us</h1><p>Visit us, call us or send us an email.</p></section>
 <section class="contact-layout"><div class="contact-panel"><h2>Get in Touch</h2><div class="contact-item"><span>⌖</span><div><h3>Address</h3><p>12, Grand Spice Avenue,<br>Anna Nagar, Chennai, Tamil Nadu 600040, India</p></div></div><div class="contact-item"><span>☎</span><div><h3>Phone</h3><p>+91 98765 43210</p></div></div><div class="contact-item"><span>✉</span><div><h3>Email</h3><p>hello@royalspice.example</p></div></div><div class="contact-item"><span>◷</span><div><h3>Opening Hours</h3><p>Monday – Sunday: 11:00 AM – 10:30 PM</p></div></div></div>
 <div class="contact-note"><h2>Come hungry. Leave happy.</h2><p>Whether you are planning a family lunch, a casual dinner or a special celebration, our team is ready to welcome you.</p><div class="map-placeholder">ROYAL SPICE<br><small>Anna Nagar · Chennai</small></div></div></section></main><footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kishore Kumar P</strong></p></footer></body></html>
-'''
+
 
 index.html  
 
-'''
+
 <!DOCTYPE html>
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Home</title><link rel="stylesheet" href="style.css"></head>
@@ -80,11 +80,11 @@ index.html
 </main>
 <footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kishore Kumar P</strong></p></footer>
 </body></html>
-'''
+
 
 menu.html 
 
-'''
+
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Menu</title><link rel="stylesheet" href="style.css"></head><body>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
@@ -104,7 +104,7 @@ menu.html
 <article class="food-card"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="Ice cream dessert"><div><h3>Vanilla Sundae</h3><p>Creamy vanilla ice cream with toppings.</p><b>₹120</b></div></article>
 <article class="food-card"><img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=700&q=80" alt="Fresh lime drink"><div><h3>Fresh Lime Cooler</h3><p>Refreshing lime, mint and sparkling water.</p><b>₹80</b></div></article>
 </div></main><footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kishore Kumar P</strong></p></footer></body></html>
-'''
+
 style.css  
 
 
@@ -561,6 +561,7 @@ body {
         height: 280px;
     }
 }
+
 
 OUTPUT:
 <img width="1917" height="1030" alt="image" src="https://github.com/user-attachments/assets/a079c1f6-8978-425e-83bb-d271da3ff416" />
